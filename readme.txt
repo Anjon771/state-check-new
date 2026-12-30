@@ -1,1 +1,0 @@
-state persistence validation
